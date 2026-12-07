@@ -23,7 +23,7 @@ Regras gerais valem do AGENTS.md global (~/AGENTS.md) e do pessoal (~/armandonet
 - Bingerminger/cat-o-fit (AGPL-3.0): planos periodizados e carga de treino
 - stravalib/stravalib (Apache-2.0): cliente da API v3 do Strava
 
-**Motivacao da licenca:** varias referencias sao AGPL. Copiar codigo delas obriga o projeto a ser AGPL tambem. Usar so como inspiracao de ideias e arquitetura, e decidir a licenca do run-quest antes de qualquer trecho copiado.
+**Licenca: AGPL-3.0** (decidida em 2026-12-06 pelo Armando). **Motivacao:** combina com as referencias AGPL e protege um app selfhosted de virar servico fechado. Mesmo assim, usar as referencias so como inspiracao de ideias e arquitetura, sem copiar trechos; so entra codigo de terceiros compativel com AGPL-3.0 (MIT e Apache-2.0 servem).
 
 ## Regras do projeto
 
@@ -33,12 +33,11 @@ Regras gerais valem do AGENTS.md global (~/AGENTS.md) e do pessoal (~/armandonet
 
 ## Status
 
-MVP das 5 fatias pronto em 2026-12-06 (esqueleto, treinos, corrida ao vivo, animacao, Strava). Backend com 6 testes passando; front com type-check e build ok; fluxo ao vivo simulado e replay verificados no navegador. Commit inicial 5024255 enviado para github.com/armandonettox/run-quest (repo PRIVADO; so tornar publico depois de definir a licenca).
+MVP das 5 fatias pronto em 2026-12-06 (esqueleto, treinos, corrida ao vivo, animacao, Strava). Backend com 6 testes passando; front com type-check e build ok; fluxo ao vivo simulado e replay verificados no navegador. Commit inicial 5024255 enviado para github.com/armandonettox/run-quest (tornado PUBLICO em 2026-12-06, com licenca AGPL-3.0).
 
 Pendente:
 - Strava nunca foi testado com credenciais reais (so o caso "nao configurado")
 - Docker Compose validado em 2026-12-06 (build, PostgreSQL, nginx na porta do `.env`, cadastro, treino, GPS, importacao GPX); o `.env` local de teste esta ignorado pelo git
 - GPS real nao testado em celular (exige HTTPS)
 - Paleta provisoria em `frontend/src/theme.ts`, aguardando aprovacao do Armando; depois registrar como regra aqui
-- Licenca do projeto (depois tornar o repo publico) e README final
 - Ideias: fantasma de treino anterior real, pausa na corrida, `.tcx`, Alembic

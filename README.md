@@ -52,4 +52,4 @@ A demo animada sem login fica em `/demo`.
 
 ## Licenca
 
-A definir.
+AGPL-3.0, veja o arquivo [LICENSE](LICENSE). Se voce modificar o run-quest e oferecer o servico a outras pessoas pela rede, precisa publicar o codigo modificado sob a mesma licenca.
