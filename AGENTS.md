@@ -33,12 +33,12 @@ Regras gerais valem do AGENTS.md global (~/AGENTS.md) e do pessoal (~/armandonet
 
 ## Status
 
-MVP das 5 fatias pronto em 2026-12-06 (esqueleto, treinos, corrida ao vivo, animacao, Strava). Backend com 6 testes passando; front com type-check e build ok; fluxo ao vivo simulado e replay verificados no navegador. Sem commits ainda.
+MVP das 5 fatias pronto em 2026-12-06 (esqueleto, treinos, corrida ao vivo, animacao, Strava). Backend com 6 testes passando; front com type-check e build ok; fluxo ao vivo simulado e replay verificados no navegador. Commit inicial 5024255 enviado para github.com/armandonettox/run-quest (repo PRIVADO; so tornar publico depois de definir a licenca).
 
 Pendente:
 - Strava nunca foi testado com credenciais reais (so o caso "nao configurado")
 - Docker Compose validado em 2026-12-06 (build, PostgreSQL, nginx na porta do `.env`, cadastro, treino, GPS, importacao GPX); o `.env` local de teste esta ignorado pelo git
 - GPS real nao testado em celular (exige HTTPS)
 - Paleta provisoria em `frontend/src/theme.ts`, aguardando aprovacao do Armando; depois registrar como regra aqui
-- Licenca do projeto, README final e subir para o GitHub
+- Licenca do projeto (depois tornar o repo publico) e README final
 - Ideias: fantasma de treino anterior real, pausa na corrida, `.tcx`, Alembic
