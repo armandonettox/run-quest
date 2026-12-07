@@ -1,0 +1,149 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  background: var(--c-bg, #0a1210);
+  color: var(--c-text, #e8f1ec);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  overflow: hidden;
+}
+
+a {
+  color: var(--c-done);
+  text-decoration: none;
+}
+
+/* paginas comuns (a arena de corrida usa tela cheia propria) */
+.page {
+  position: fixed;
+  inset: 0;
+  overflow: auto;
+  padding: 20px 16px 48px;
+}
+.wrap {
+  max-width: 880px;
+  margin: 0 auto;
+}
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.spread {
+  justify-content: space-between;
+}
+h1 {
+  font-size: 26px;
+  margin: 0 0 4px;
+}
+h2 {
+  font-size: 16px;
+  margin: 28px 0 10px;
+  color: var(--c-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.muted {
+  color: var(--c-muted);
+  font-size: 13px;
+}
+.panel {
+  background: var(--c-ground);
+  border: 1px solid var(--c-trackEdge);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+.list {
+  display: grid;
+  gap: 10px;
+}
+.btn {
+  background: var(--c-track);
+  color: var(--c-text);
+  border: 1px solid var(--c-trackEdge);
+  border-radius: 10px;
+  padding: 9px 14px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover {
+  border-color: var(--c-remaining);
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.btn.primary {
+  background: var(--c-done);
+  color: var(--c-bg);
+  border-color: var(--c-done);
+}
+.btn.danger {
+  color: var(--c-danger);
+}
+.btn.small {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+.input {
+  width: 100%;
+  background: var(--c-bg);
+  color: var(--c-text);
+  border: 1px solid var(--c-trackEdge);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+}
+.input:focus {
+  outline: 2px solid var(--c-done);
+  outline-offset: 0;
+}
+label.field {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--c-muted);
+}
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background: var(--c-track);
+  color: var(--c-muted);
+  border: 1px solid var(--c-trackEdge);
+}
+.error {
+  color: var(--c-danger);
+  font-size: 14px;
+}
+.ok {
+  color: var(--c-done);
+  font-size: 14px;
+}
+.bar {
+  display: flex;
+  height: 8px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--c-track);
+}
+.bar i {
+  display: block;
+  height: 100%;
+  border-right: 2px solid var(--c-ground);
+}
